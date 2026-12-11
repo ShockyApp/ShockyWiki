@@ -3,43 +3,49 @@ title: Home
 nav_order: 1
 ---
 
-# Shocky wiki
+# Shocky
 
-Shocky is a small self-hosted shocker server. It is one Docker container ([ShockyHub](https://github.com/ShockyApp/ShockyHub)) plus generic ESP32 firmware ([ShockyFirmware](https://github.com/ShockyApp/ShockyFirmware)), and it drives CaiXianlin 433 MHz shockers. Anyone can sign up, add their own ESP32s and shockers, and hand out limited share links.
+Shocky lets you control CaiXianlin 433 MHz shockers from a website, from your phone, from VRChat or from your own scripts. You can also hand out share links so other people can control them, within limits you set.
+
+![Two shockers on the Shockers tab](images/shockers.png)
+
+## How it works
 
 ```
-browser / API ──HTTPS──> Cloudflare ──> nginx ──> Shocky (Docker, :8000) <──wss── ESP32 ──433 MHz──> shockers
-                                                 ShockyHub OSC on the same network ──UDP──┘
+shocky.app  <──Wi-Fi──>  ESP32  ──433 MHz radio──>  shockers
 ```
 
-## Getting started
+- **The ESP32** is a small Wi-Fi board. It sits at home, plugged into USB power, and turns commands from the website into radio signals.
+- **The transmitter** is a tiny radio board wired to the ESP32.
+- **The shockers** pick up the radio signals.
+- **The website** ([shocky.app](https://shocky.app), or your own server) is where you control everything.
 
-1. [Host a server](Hosting.md), or get an account on someone else's.
-2. [Accounts](Accounts.md): sign up, confirm your email, and turn on two-factor login.
-3. [Hardware](Hardware.md): what to buy and how to wire it.
-4. [Set up a device](Device-setup.md): flash and configure the ESP32 from your browser, or over its Wi-Fi hotspot.
-5. [Shockers](Shockers.md): add and pair them.
-6. [Share links](Share-links.md): let other people control your shockers, within limits.
+## Pick a server
 
-For apps and scripts, see the [API](API.md).
+- **[shocky.app](https://shocky.app) (recommended):** nothing to run or maintain. [Sign up](https://shocky.app/register) and you're ready.
+- **Your own server:** you run it, on your own machine and domain. See [Host your own server](Hosting.md).
 
-## Screenshots
+The rest of the guides use shocky.app. On your own server, use its address instead.
 
-![Shocker controls](images/shockers.png)
+## Start here
 
-<details>
-<summary>More: a share link on a phone, share links, the log and devices</summary>
+Follow these in order.
 
-<img src="images/share.png" alt="A share link opened on a phone, with its limits hatched on the sliders" width="360">
+1. [Buy the hardware](Hardware.md)
+2. [Wire it up](Wiring.md)
+3. [Set up the ESP32](Device-setup.md)
+4. [Add and pair your shockers](Shockers.md)
 
-![Share links](images/shares.png)
-![Log of every command](images/logs.png)
-![Devices](images/devices.png)
+Then:
 
-</details>
+- [Share with other people](Share-links.md)
+- [Use it in VRChat](VRChat.md)
+
+Stuck? See [Troubleshooting](Troubleshooting.md). If your ESP32 board doesn't work, [report it](Report-a-board.md).
 
 ## Safety
 
-- The firmware stops every shocker when it loses the server connection.
-- Every command ends with 300 ms of "vibrate 0" so the collar stops.
-- Duration is capped at 30 s on both the server and the firmware.
+- The ESP32 stops every shocker the moment it loses its connection to the server.
+- Every command ends with 300 ms of "vibrate at 0", so the shocker stops.
+- Nothing runs longer than 30 seconds. The server and the ESP32 both enforce this.
+- **Stop** always works, even on a paused share link.

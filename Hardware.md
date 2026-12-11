@@ -1,20 +1,49 @@
 ---
-title: Hardware
-nav_order: 4
+title: 1. Buy the hardware
+parent: Get started
+nav_order: 1
 ---
 
-# Hardware
+# 1. Buy the hardware
 
-Hardware we use:
-- **ESP32:** [ESP32 DevKit (CP2102)](https://www.aliexpress.com/item/1005013186436956.html). Any ESP32, ESP32-S2, ESP32-S3 or ESP32-C3 board works, for example an S2 Mini, a C3 SuperMini or an S3 DevKitC. The flasher detects the chip and installs the matching build. On S2, S3 and C3 boards, use the port wired straight to the chip (on boards with two USB ports it is usually labelled USB, not UART). On an S2, pick the port again after flashing, because it shows up as a new device. Not supported: the ESP8266, which has no RMT peripheral, and the ESP32-C6, which needs a newer Arduino core.
-- **433 MHz transmitter:** [this ASK module](https://www.aliexpress.com/item/1005008139958567.html). Other 433 MHz ASK transmitters should work too, such as the FS1000A or, better, an STX882 / H34A.
-- **Shockers:** [CaiXianlin 433 MHz shockers](https://www.aliexpress.com/item/1005005133046985.html).
+## Shopping list
 
-Wire the transmitter like this:
-- VCC to 5V (or 3.3V)
-- GND to GND
-- DATA to a free GPIO (4 by default)
+| Part | What to buy | How many |
+|---|---|---|
+| ESP32 board | [ESP32 DevKit (CP2102)](https://www.aliexpress.com/item/1005013186436956.html) | 1 |
+| 433 MHz transmitter | [433 MHz ASK transmitter module](https://www.aliexpress.com/item/1005008139958567.html) | 1 |
+| Shockers | [CaiXianlin 433 MHz shocker](https://www.aliexpress.com/item/1005005133046985.html) | as many as you want |
+| Jumper wires | 3 wires that fit the pins on your boards | 3 |
+| USB cable | One that fits the ESP32 and **carries data** | 1 |
+| USB power | Any USB phone charger, to keep the ESP32 running | 1 |
 
-Solder a 17 cm wire to ANT as the antenna. It makes a big difference to range.
+One ESP32 runs all your shockers. You don't need one per shocker.
 
-Next: [set up the device](Device-setup.md).
+### About the parts
+
+- **The transmitter** has a coil antenna already on the board. There's nothing to add.
+- **Soldering** is up to you. This is a DIY build. Some listings sell the boards with their pins already soldered on. If you don't want to solder, buy those, and connect them with jumper wires.
+- **The USB cable** must carry data, not just power. Some cheap cables are charge-only, and the computer won't see the ESP32 through them.
+
+## Other ESP32 boards
+
+The links above are the tested parts. Other boards with these chips also work:
+
+| Chip | Works? |
+|---|---|
+| ESP32 | Yes |
+| ESP32-S2 (for example S2 Mini) | Yes |
+| ESP32-S3 (for example S3 DevKitC) | Yes |
+| ESP32-C3 (for example C3 SuperMini) | Yes |
+| ESP32-C6 | No |
+| ESP8266 | No |
+
+The installer detects the chip and installs the right build by itself.
+
+On S2, S3 and C3 boards with two USB ports, plug into the one wired straight to the chip. It's usually labelled **USB**, not **UART**.
+
+## Other transmitters
+
+Only the transmitter linked above is tested. If you try a different one, [report how it went](Report-a-board.md).
+
+Next: [wire it up](Wiring.md).

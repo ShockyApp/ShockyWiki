@@ -1,11 +1,12 @@
 ---
 title: API
-nav_order: 8
+parent: Using Shocky
+nav_order: 3
 ---
 
 # API
 
-Make a key under the **API** tab. The tab also shows ready-to-copy examples with your real shocker IDs, and links to the interactive reference at `/api/docs`, where you can paste a key and try every call.
+Make a key under the **API** tab. The tab lists your shocker IDs, and links to the interactive reference at `/api/docs`, where you can paste a key and try every call.
 
 Each key has a name and its own permissions:
 
@@ -19,14 +20,16 @@ Control limits work like a share link's: which shockers, which types, max intens
 The quickest call puts everything in the URL:
 
 ```sh
-curl -X POST -H "Authorization: Bearer $KEY" "https://shocks.example.com/api/shockers/3/vibrate?intensity=40&duration_ms=1500"
-curl -X POST -H "Authorization: Bearer $KEY" https://shocks.example.com/api/shockers/3/stop
+curl -X POST -H "Authorization: Bearer $KEY" "https://shocky.app/api/shockers/3/vibrate?intensity=40&duration_ms=1500"
+curl -X POST -H "Authorization: Bearer $KEY" https://shocky.app/api/shockers/3/stop
 ```
 
 Or send JSON to `/api/control`:
 
 ```sh
-curl -X POST https://shocks.example.com/api/control   -H "Authorization: Bearer $KEY" -H "Content-Type: application/json"   -d '{"shocker_id": 3, "type": "vibrate", "intensity": 40, "duration_ms": 1500}'
+curl -X POST https://shocky.app/api/control \
+  -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+  -d '{"shocker_id": 3, "type": "vibrate", "intensity": 40, "duration_ms": 1500}'
 ```
 
 - `type` is one of `shock`, `vibrate`, `beep` or `stop`.
@@ -39,7 +42,7 @@ Errors: 401 bad key · 403 not allowed by the key's permissions or limits · 404
 
 ## Live API (WebSocket)
 
-`wss://shocks.example.com/ws/api` keeps one connection open for sending commands and getting events as they happen.
+`wss://shocky.app/ws/api` keeps one connection open for sending commands and getting events as they happen.
 
 Log in with an `Authorization: Bearer <key>` header, or send `{"auth": "<key>"}` as the first message if your client can't set headers. The server answers with `{"event": "hello", "username": ..., "scopes": [...], "listening": true}`. With the `control` permission it also has `shockers` (the ones this key may use, each with `id`, `name`, `device_id` and `online`) and `limits` (`types`, `max_intensity` and `max_duration_ms`).
 
@@ -59,11 +62,11 @@ With the `read` permission you also get events. A `command` event arrives for ev
 ← {"event": "device", "id": 1, "name": "Bedroom ESP32", "online": false}
 ```
 
-Commands get the same permission, limit and logging checks as over HTTP. Deleting the key, disabling the account or logging out closes the connection. An account can have up to 20 connections receiving events. Quick test: `uvx websocat -H "Authorization: Bearer $KEY" wss://shocks.example.com/ws/api`.
+Commands get the same permission, limit and logging checks as over HTTP. Deleting the key, disabling the account or logging out closes the connection. An account can have up to 20 connections receiving events. Quick test: `uvx websocat -H "Authorization: Bearer $KEY" wss://shocky.app/ws/api`.
 
 ## Local control
 
-An app on the same network as an ESP32 can send it commands directly, over UDP port 47832. [ShockyHub OSC](https://github.com/ssamjh/ShockyHub-OSC) does this by itself.
+An app on the same network as an ESP32 can send it commands directly, over UDP port 47832. [Shocky OSC](VRChat.md) does this by itself.
 
 Send `{"local": true}` on the live API with a key that has the `control` permission. The answer lists each device with its `latency_ms` (server to ESP32 and back), its local `ip`, and a ticket for each shocker the key may use:
 
