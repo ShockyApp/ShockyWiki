@@ -1,4 +1,9 @@
 # GitHub Pages builds this repo with Jekyll and serves it at https://wiki.shocky.app (see CNAME).
-# README.md becomes the home page, and links to other .md pages are rewritten to work on the site.
+# Theme: Just the Docs. Each page's front matter sets its sidebar title and order; links between .md pages just work.
 title: Shocky wiki
 description: Setting up and using Shocky
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins: [jekyll-remote-theme]
+aux_links:
+  ShockyHub on GitHub: https://github.com/ShockyApp/ShockyHub
+exclude: [README.md]  # the repo's own README, not a wiki page

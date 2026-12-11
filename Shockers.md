@@ -1,3 +1,8 @@
+---
+title: Shockers
+nav_order: 6
+---
+
 # Shockers
 
 To add one, give it a name under **Add shocker**. Leave RF ID blank and a random one is picked. Then pair it:

@@ -1,3 +1,8 @@
+---
+title: Hardware
+nav_order: 4
+---
+
 # Hardware
 
 Hardware we use:

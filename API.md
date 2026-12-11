@@ -1,3 +1,8 @@
+---
+title: API
+nav_order: 8
+---
+
 # API
 
 Make a key under the **API** tab. The tab also shows ready-to-copy examples with your real shocker IDs, and links to the interactive reference at `/api/docs`, where you can paste a key and try every call.

@@ -1,3 +1,8 @@
+---
+title: Accounts
+nav_order: 3
+---
+
 # Accounts
 
 1. Sign up with a username, an email and a password of at least 10 characters. The username is the only name other users see; your email stays private, except to the admin. You can change the username under **Account**, once every 90 days. Names that sound like the people running the site, such as `admin` or `shocky-support`, are reserved for the admin, who can switch to one there.

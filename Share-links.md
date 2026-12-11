@@ -1,3 +1,8 @@
+---
+title: Share links
+nav_order: 7
+---
+
 # Share links
 
 Each link has:

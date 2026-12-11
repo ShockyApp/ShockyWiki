@@ -1,6 +1,11 @@
+---
+title: Hosting a server
+nav_order: 2
+---
+
 # Hosting a server
 
-You need Docker with Compose, and a domain with HTTPS in front (the diagram on the [home page](README.md) uses Cloudflare and nginx).
+You need Docker with Compose, and a domain with HTTPS in front (the diagram on the [home page](index.md) uses Cloudflare and nginx).
 
 ```sh
 git clone https://github.com/ShockyApp/ShockyHub && cd ShockyHub
