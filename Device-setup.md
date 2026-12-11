@@ -41,6 +41,6 @@ The fallback hotspot always needs that password, so nobody nearby can repoint yo
 
 The ESP32 connects out to `wss://<your host>/ws/device` and checks the server's certificate against the roots in the firmware's [`src/roots.h`](https://github.com/ShockyApp/ShockyFirmware/blob/main/src/roots.h). Those are the roots Cloudflare's certificates chain to. **Server address** in setup lets you point it at a LAN address over plain `ws://` instead.
 
-The firmware lives in [ShockyFirmware](https://github.com/ShockyApp/ShockyFirmware). The flasher downloads it from [firmware.shocky.app](https://firmware.shocky.app/) and lets you pick any released version (the newest by default). To flash without the browser, see that repo's README.
+The firmware lives in [ShockyFirmware](https://github.com/ShockyApp/ShockyFirmware). The flasher downloads it from [fw.shocky.app](https://fw.shocky.app/) and lets you pick any released version (the newest by default). To flash without the browser, see that repo's README.
 
 Next: [add your shockers](Shockers.md).
