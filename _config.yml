@@ -1,0 +1,4 @@
+# GitHub Pages builds this repo with Jekyll and serves it at https://wiki.shocky.app (see CNAME).
+# README.md becomes the home page, and links to other .md pages are rewritten to work on the site.
+title: Shocky wiki
+description: Setting up and using Shocky
