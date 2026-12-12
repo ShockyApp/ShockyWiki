@@ -20,7 +20,7 @@ Working boards that aren't on the [shopping list](Hardware.md) are worth reporti
 
 ### The device has been online
 
-On the **Devices** tab, open **Log** on the device's card. Copy the lines.
+On the **Devices** tab, click the device's card to open it, then open **Log**. Copy the lines.
 
 ### The device never comes online
 

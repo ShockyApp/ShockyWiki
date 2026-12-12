@@ -28,6 +28,8 @@ The shocker now listens to Shocky. Press **Beep** again to check: it should beep
 
 Didn't work? See [Troubleshooting](Troubleshooting.md#a-shocker-doesnt-react).
 
+To remove a shocker later, open the **•••** menu on its card and choose **Remove shocker**.
+
 ## You're done
 
 Everything is set up. Next:

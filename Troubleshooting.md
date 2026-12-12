@@ -1,12 +1,12 @@
 ---
 title: Troubleshooting
-nav_order: 4
+nav_order: 5
 has_children: true
 ---
 
 # Troubleshooting
 
-Start with the device's **Log**: on the **Devices** tab, open **Log** on its card. It shows what the ESP32 has been doing, including lines from before it came online.
+Start with the device's **Log**: on the **Devices** tab, click the device's card to open it, then open **Log**. It shows what the ESP32 has been doing, including lines from before it came online.
 
 ## Flashing doesn't work
 
@@ -43,10 +43,10 @@ That's normal. It comes back as a new port. Click **Connect to ESP32** and pick 
 
 ## A shocker doesn't react
 
-1. Check the dot on the shocker's card is green. If not, the ESP32 is offline: see above.
+1. Check the shocker's card says **Online**. If not, the ESP32 is offline: see above.
 2. Pair it again: hold the shocker's power button until it beeps, then press **Beep** on its card.
-3. Open the device's **Log**, and press **Beep** again. A line like `rf 12345 type 3 intensity 0 for 1000ms` means the ESP32 sent the signal.
-   - Line there, but no beep: check the wiring, and that **TX pin** on the device's card matches the pin wired to DATA.
+3. Open the device's **Log** (on the **Devices** tab, inside its card), and press **Beep** again. A line like `rf 12345 type 3 intensity 0 for 1000ms` means the ESP32 sent the signal.
+   - Line there, but no beep: check the wiring, and that **TX pin** inside the device's card matches the pin wired to DATA.
    - No line: the command didn't reach the ESP32. The shocker's card shows the reason.
 
 ## The ESP32 won't start after changing the TX pin

@@ -18,13 +18,13 @@ The hotspot is named **Shocky-** and four characters, for example `Shocky-3F2A`.
 | The ESP32 is... | Hotspot |
 |---|---|
 | Flashed, but never set up | Always on, no password |
-| Set up, but can't reach its Wi-Fi for 5 minutes | On, with a password. The password is on the device's card |
+| Set up, but can't reach its Wi-Fi for 5 minutes | On, with a password. The password is inside the device's card, under **Set up over Wi-Fi hotspot** |
 
 While the hotspot is on, the ESP32 keeps trying its saved Wi-Fi once a minute. It doesn't try while a phone is connected to the hotspot, so you don't get kicked off halfway through. Once the Wi-Fi is back, the hotspot turns off.
 
 ## Steps
 
-1. On the device's card, open **Set up over Wi-Fi hotspot** and click **Make pairing code**. The code works once, for 30 minutes.
+1. On the **Devices** tab, click the device's card to open it. Open **Set up over Wi-Fi hotspot** and click **Make pairing code**. The code works once, for 30 minutes.
 
    ![A pairing code on the device's card](images/hotspot-pairing.png)
 

@@ -1,6 +1,6 @@
 ---
 title: Host your own server
-nav_order: 5
+nav_order: 6
 ---
 
 # Host your own server
@@ -108,10 +108,12 @@ A server on your own network without HTTPS also works for the ESP32. Give it the
 
 ## Admin
 
-The admin account gets a **Users** tab. From there you can:
+The admin account gets a **Users** tab (under **More** on a phone). From there you can:
 
-- **Invite people:** makes a sign-up link that works even when sign-ups are closed. Each one works for one account, for 7 days.
+- **+ Invite someone:** makes a sign-up link that works even when sign-ups are closed. Each one works for one account, for 7 days.
 - **Disable** or **delete** accounts.
+
+Usernames can't be changed. A deleted account's username stays taken, so nobody can pose as that person later.
 
 Usernames that sound like the people running the site, such as `admin` or `shocky-support`, are reserved. Only the admin can take one.
 

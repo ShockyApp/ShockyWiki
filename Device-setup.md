@@ -49,9 +49,9 @@ The ESP32 restarts and joins your Wi-Fi. The page waits for it to come online.
 
 ## Done
 
-The dot on the card turns green and says **online**, with the round-trip time to the ESP32.
+The card says **Online**, and shows the chip, the firmware version and the round-trip time to the ESP32. Click the card to open it.
 
-![A device online, with its TX pin and log](images/device-online.png)
+![An online device's card, opened, with its TX pin and log](images/device-online.png)
 
 Unplug it from the computer and plug it into a USB charger wherever you want it. It reconnects by itself.
 
@@ -59,9 +59,9 @@ Not coming online? See [Troubleshooting](Troubleshooting.md#the-esp32-doesnt-com
 
 ## Good to know
 
-- You can run setup again at any time, for example to change Wi-Fi. Each run gives the ESP32 a new key, and the old one stops working.
-- **TX pin** on the card changes the pin straight away, without a restart.
-- **Log** on the card shows what the ESP32 is doing. Useful when something doesn't work.
+- You can run setup again at any time, under **Set up again over USB**, for example to change Wi-Fi. Each run gives the ESP32 a new key, and the old one stops working.
+- **TX pin**, inside the card, changes the pin straight away, without a restart.
+- **Log**, inside the card, shows what the ESP32 is doing. Useful when something doesn't work.
 - No USB? A flashed ESP32 can also be set up from a phone, over its own Wi-Fi hotspot. See [Set up over the hotspot](Hotspot.md).
 
 Next: [add and pair your shockers](Shockers.md).

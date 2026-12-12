@@ -29,7 +29,7 @@ The rest of the guides use shocky.app. On your own server, use its address inste
 
 ## Start here
 
-Follow these in order.
+Read [Safety](Safety.md) first, then follow these in order.
 
 1. [Buy the hardware](Hardware.md)
 2. [Wire it up](Wiring.md)
@@ -45,7 +45,7 @@ Stuck? See [Troubleshooting](Troubleshooting.md). If your ESP32 board doesn't wo
 
 ## Safety
 
-- The ESP32 stops every shocker the moment it loses its connection to the server.
-- Every command ends with 300 ms of "vibrate at 0", so the shocker stops.
-- Nothing runs longer than 30 seconds. The server and the ESP32 both enforce this.
-- **Stop** always works, even on a paused share link.
+{: .warning }
+Shockers give real electric shocks. Never put one on the neck, head or chest. **Read [Safety](Safety.md) before you start.**
+
+Shocky has no emergency stop button. Keep the ESP32 somewhere you can quickly unplug it: cutting its power stops the shockers. Best of all, have someone with you who can unplug it in an emergency. See [Stopping](Safety.md#stopping).

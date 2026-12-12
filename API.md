@@ -57,7 +57,7 @@ Send the same JSON as `/api/control`, with an optional `id`. The reply echoes th
 With the `read` permission you also get events. A `command` event arrives for every command sent to your shockers, whether it came from the website, an API key or a share link, and includes the share link's nickname. A `device` event arrives when an ESP32 connects or drops:
 
 ```
-← {"event": "command", "shocker_id": 3, "shocker": "Collar", "type": "shock", "intensity": 25, "duration_ms": 1000,
+← {"event": "command", "shocker_id": 3, "shocker": "Left leg", "type": "shock", "intensity": 25, "duration_ms": 1000,
    "via": "share", "label": "Alex", "who": "Robin", "at": 1796551771.2}
 ← {"event": "device", "id": 1, "name": "Bedroom ESP32", "online": false}
 ```

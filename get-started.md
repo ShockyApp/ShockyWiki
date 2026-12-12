@@ -1,10 +1,12 @@
 ---
 title: Get started
-nav_order: 2
+nav_order: 3
 has_children: true
 ---
 
 # Get started
+
+Read [Safety](Safety.md) first.
 
 Do the steps below in order. You need:
 

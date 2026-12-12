@@ -4,6 +4,10 @@ title: Shocky wiki
 description: Setting up and using Shocky
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins: [jekyll-remote-theme]
+color_scheme: shocky  # _sass/color_schemes/shocky.scss, the app's colours
+callouts:
+  note: { title: Note, color: yellow }
+  warning: { title: Warning, color: red }
 aux_links:
   Shocky: https://shocky.app
   GitHub: https://github.com/ShockyApp

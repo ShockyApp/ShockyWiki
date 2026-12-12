@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 600" font-family="Segoe UI, system-ui, sans-serif">
+<title>Where to wear a shocker: on the arms, legs or front of the hips only, never on the genitals. Never on the neck, chest or spine.</title>
+<defs>
+  <!-- Drawn as thick round strokes, twice: once wider for the outline, once for the fill -->
+  <g id="body" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="48" r="14"/>
+    <line x1="0" y1="62" x2="0" y2="95"/>
+    <polygon points="-38,100 38,100 30,200 30,250 -30,250 -30,200"/>
+    <polyline fill="none" points="-44,106 -62,185 -72,265"/>
+    <polyline fill="none" points="44,106 62,185 72,265"/>
+    <polyline fill="none" points="-18,255 -22,360 -24,460"/>
+    <polyline fill="none" points="18,255 22,360 24,460"/>
+  </g>
+  <g id="figure">
+    <use xlink:href="#body" fill="#525660" stroke="#525660" stroke-width="30"/>
+    <use xlink:href="#body" fill="#24262c" stroke="#24262c" stroke-width="26"/>
+  </g>
+  <g id="ok">
+    <circle r="13" fill="#173b2c" stroke="#69dfac" stroke-width="2.5"/>
+    <path d="M-6 0.5 L-1.5 5 L6.5 -4.5" fill="none" stroke="#69dfac" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="no">
+    <circle r="13" fill="#3d1719" stroke="#ff6b6f" stroke-width="2.5"/>
+    <path d="M-5.5 -5.5 L5.5 5.5 M5.5 -5.5 L-5.5 5.5" stroke="#ff6b6f" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+</defs>
+
+<g transform="translate(160 20)">
+  <use xlink:href="#figure"/>
+  <use xlink:href="#no" x="0" y="76"/>
+  <use xlink:href="#no" x="16" y="140"/>  <!-- over the heart: the figure's left, so the viewer's right -->
+  <use xlink:href="#ok" x="0" y="248"/>
+  <use xlink:href="#ok" x="-53" y="150"/><use xlink:href="#ok" x="53" y="150"/>
+  <use xlink:href="#ok" x="-67" y="228"/><use xlink:href="#ok" x="67" y="228"/>
+  <use xlink:href="#ok" x="-20" y="315"/><use xlink:href="#ok" x="20" y="315"/>
+  <use xlink:href="#ok" x="-23" y="415"/><use xlink:href="#ok" x="23" y="415"/>
+  <text x="0" y="510" text-anchor="middle" fill="#f5f5f6" font-size="18" font-weight="600">Front</text>
+</g>
+
+<g transform="translate(440 20)">
+  <use xlink:href="#figure"/>
+  <line x1="0" y1="100" x2="0" y2="250" stroke="#525660" stroke-width="2"/>
+  <use xlink:href="#no" x="0" y="76"/>
+  <use xlink:href="#no" x="0" y="135"/>
+  <use xlink:href="#no" x="0" y="185"/>
+  <use xlink:href="#no" x="0" y="235"/>
+  <use xlink:href="#ok" x="-53" y="150"/><use xlink:href="#ok" x="53" y="150"/>
+  <use xlink:href="#ok" x="-20" y="315"/><use xlink:href="#ok" x="20" y="315"/>
+  <use xlink:href="#ok" x="-23" y="415"/><use xlink:href="#ok" x="23" y="415"/>
+  <text x="0" y="510" text-anchor="middle" fill="#f5f5f6" font-size="18" font-weight="600">Back</text>
+</g>
+
+<g font-size="16" fill="#adb1bc">
+  <use xlink:href="#ok" x="120" y="572"/><text x="142" y="578">Arms, legs, hips</text>
+  <use xlink:href="#no" x="300" y="572"/><text x="322" y="578">Never: neck, chest, spine</text>
+</g>
+</svg>
