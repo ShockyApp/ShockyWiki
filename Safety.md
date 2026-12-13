@@ -8,16 +8,15 @@ nav_order: 2
 Shockers give real electric shocks. Read this before you use one, and make sure everyone who wears one or controls one has read it too.
 
 {: .warning }
-Never put a shocker on the neck, head or chest, or anywhere near the heart or spine. A shock there can affect your heartbeat, breathing, sight or hearing, or make you pass out.
+Never put a shocker on the neck, head or chest, or anywhere near the heart or spine. A shock there can affect your heartbeat, breathing, sight or hearing, **if you play stupid games, you win stupid prizes**.
 
 ## Where to wear it
 
 ![Front and back of a body. Green ticks on the upper arms, forearms, front of the hips, thighs and calves. Red crosses on the neck, over the heart and down the spine.](images/placement.svg)
 
 - **Only on the arms, the legs or the front of the hips**, such as the upper arm, the thigh or the upper inner thigh.
-- **Not on the genitals.** A shocker pushes its current through two small metal prongs, which can burn thin, sensitive skin. Nobody has tested these shockers there, and they aren't made for it.
 - **Never** on the neck, the head, the chest, near the heart, or along the spine. That includes wearing one as a collar.
-- Don't touch the metal contacts while it's on.
+- Don't touch the contacts while it's on. It hurts on your fingers, trust me.
 - Wear it on clean, dry skin that isn't broken or irritated. Move it to a different spot now and then, and stop if the skin gets sore or red.
 
 ## Who shouldn't use one
@@ -36,12 +35,12 @@ If you aren't sure, ask a doctor first.
 
 - Not in water, such as in the bath, the shower or a pool, and not when you're sweating heavily.
 - Not while sleeping, driving or operating machinery.
-- Preferably not alone. Have someone with you who can unplug the ESP32 if something goes wrong (see [below](#stopping)). Never use it alone if you couldn't take it off yourself, like when you're tied up.
+- Not alone. Have someone with you who can unplug the ESP32 if something goes wrong (see [below](#stopping)). Never use it alone if you couldn't take it off yourself, like when you're tied up.
 
 ## Start low
 
-- Try it on yourself first, with **Vibrate** and then a low shock intensity, before anyone else controls it.
-- Use the lowest intensity and shortest duration that does what you want. Raise it slowly.
+- Try it on yourself first, with a low shock intensity (1%), before anyone else controls it.
+- Use the lowest intensity and shortest duration that does what you want. Raise it slowly. Test your own limits.
 - Set limits everywhere other people or apps can send commands: on [share links](Share-links.md), [API keys](API.md) and in [Shocky OSC](VRChat.md). Nothing they send can go over those limits.
 
 ## Consent
@@ -52,7 +51,7 @@ If you aren't sure, ask a doctor first.
 
 ## Stopping
 
-Shocky doesn't have an emergency stop that works everywhere at once. Plan how you'll stop it before you start.
+Plan how you'll stop it before you start.
 
 **Have someone with you who can cut the ESP32's power.** Show them where it is and how to unplug it before you start. If you get hurt, pass out or can't reach it, they can stop everything at once.
 

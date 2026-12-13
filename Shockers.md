@@ -28,6 +28,8 @@ The shocker now listens to Shocky. Press **Beep** again to check: it should beep
 
 Didn't work? See [Troubleshooting](Troubleshooting.md#a-shocker-doesnt-react).
 
+Pairing isn't permanent. To go back to the shocker's original remote, or to use it with another hub, pair it the same way: hold the power button until it beeps, then press a button on the remote or send a command from the hub. You can pair it with Shocky again the same way at any time.
+
 To remove a shocker later, open the **•••** menu on its card and choose **Remove shocker**.
 
 ## You're done

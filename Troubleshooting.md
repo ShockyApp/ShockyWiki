@@ -12,7 +12,7 @@ Start with the device's **Log**: on the **Devices** tab, click the device's card
 
 ### "Setting up over USB needs Chrome or Edge on a computer"
 
-Use Chrome or Edge on Windows, macOS or Linux. Firefox, Safari and phones can't flash.
+Use Chrome, Edge or Firefox on Windows, macOS or Linux. Safari and phones can't flash.
 
 ### The ESP32 isn't in the list of ports
 

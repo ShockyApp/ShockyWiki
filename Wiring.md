@@ -19,11 +19,11 @@ Unplug the ESP32 from USB first. Then connect three wires:
 ## Finding the pins
 
 - **GPIO 4** may be printed as **4**, **D4**, **G4** or **IO4**, depending on the board.
-- The ESP32 has several **GND** pins. Any of them works.
+- Some ESP32s have several **GND** pins. All work the same.
 - If you'd rather use a pin other than GPIO 4, that's fine. Pick it during [setup](Device-setup.md). The setup page only lists pins that are safe on your chip.
 
-## Antenna
+## Protection
 
-The transmitter's antenna is the coil already on the board. There's nothing to add.
+Once done, it's smart to pop it all into a box that prevents it from being bumped.
 
 Next: [set up the ESP32](Device-setup.md).

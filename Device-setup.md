@@ -8,7 +8,10 @@ nav_order: 3
 
 This installs the Shocky firmware on the ESP32 and connects it to your Wi-Fi. It all happens in the browser.
 
-You need Chrome or Edge on a computer, and the ESP32 plugged into it by USB.
+You need Chrome, Edge or Firefox on a computer, and the ESP32 plugged into it by USB.
+
+{: .note }
+**Using Firefox?** You need Firefox 151 or newer. The first time you click **Flash firmware**, Firefox asks you to allow the site to use serial devices before it shows the port list. Allow it, then carry on with step 4 below. If in doubt, use Chrome or Edge instead.
 
 ## Add the device
 
@@ -42,7 +45,7 @@ If nothing happens, click **Connect to ESP32** and pick its port again.
 1. **Network:** pick your Wi-Fi. Only 2.4 GHz networks show up.
 2. **Password:** your Wi-Fi password.
 3. **TX pin:** the pin wired to the transmitter's DATA. Leave it on **GPIO 4** if you followed the [wiring guide](Wiring.md).
-4. Leave **Server address** as it is.
+4. Leave **Server address** as it is, unless you opted for your own server.
 5. Click **Save to ESP32**.
 
 The ESP32 restarts and joins your Wi-Fi. The page waits for it to come online.
@@ -63,5 +66,6 @@ Not coming online? See [Troubleshooting](Troubleshooting.md#the-esp32-doesnt-com
 - **TX pin**, inside the card, changes the pin straight away, without a restart.
 - **Log**, inside the card, shows what the ESP32 is doing. Useful when something doesn't work.
 - No USB? A flashed ESP32 can also be set up from a phone, over its own Wi-Fi hotspot. See [Set up over the hotspot](Hotspot.md).
+- The ESP32 will not update firmware by itself. Firmware updates may be released which add more functionality in the future. If you want to upgrade, simply flash again and ensure to leave "Erase device" **unticked**.
 
 Next: [add and pair your shockers](Shockers.md).

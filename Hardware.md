@@ -10,12 +10,12 @@ nav_order: 1
 
 | Part | What to buy | How many |
 |---|---|---|
-| ESP32 board | [ESP32 DevKit (CP2102)](https://www.aliexpress.com/item/1005013186436956.html) | 1 |
-| 433 MHz transmitter | [433 MHz ASK transmitter module](https://www.aliexpress.com/item/1005008139958567.html) | 1 |
+| ESP32 board | Any kind of ESP32 dev kit from AliExpress. USB Type C preferred. | 1 |
+| 433 MHz transmitter | [433 MHz transmitter module](https://www.aliexpress.com/item/1005008139958567.html) | 1 |
 | Shockers | [CaiXianlin 433 MHz shocker](https://www.aliexpress.com/item/1005005133046985.html) | as many as you want |
-| Jumper wires | 3 wires that fit the pins on your boards | 3 |
-| USB cable | One that fits the ESP32 and **carries data** | 1 |
-| USB power | Any USB phone charger, to keep the ESP32 running | 1 |
+| Jumper wires | [Dupont 10cm kit](https://www.aliexpress.com/item/1005003641187997.html) | a kit |
+| USB cable | One that works with the ESP32. | 1 |
+| USB power | Any USB power brick. | 1 |
 
 One ESP32 runs all your shockers. You don't need one per shocker.
 
@@ -23,6 +23,7 @@ One ESP32 runs all your shockers. You don't need one per shocker.
 
 - **The transmitter** has a coil antenna already on the board. There's nothing to add.
 - **Soldering** is up to you. This is a DIY build. Some listings sell the boards with their pins already soldered on. If you don't want to solder, buy those, and connect them with jumper wires.
+- **Jumper Wires** technically come in 3 different formats. Male-male, male-female and female-female. Getting the pack that has all 3 types only costs a few more dollars and means you have some spare for future projects. _If you buy a pre-soldered board that has pins, you only need the female-female connector._
 - **The USB cable** must carry data, not just power. Some cheap cables are charge-only, and the computer won't see the ESP32 through them.
 
 ## Other ESP32 boards
