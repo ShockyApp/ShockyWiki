@@ -24,6 +24,7 @@ One ESP32 runs all your shockers. You don't need one per shocker.
 - **The transmitter** has a coil antenna already on the board. There's nothing to add.
 - **Soldering** is up to you. This is a DIY build. Some listings sell the boards with their pins already soldered on. If you don't want to solder, buy those, and connect them with jumper wires.
 - **Jumper Wires** technically come in 3 different formats. Male-male, male-female and female-female. Getting the pack that has all 3 types only costs a few more dollars and means you have some spare for future projects. _If you buy a pre-soldered board that has pins, you only need the female-female connector._
+- **The shockers** come on a collar strap that's really uncomfortable. There are community artists that create custom aftermarket ones. Got a 3D printer? There's a [printable spacer](https://github.com/OpenShock/3DPrints/tree/master/LolasCollarSpacer) for these shockers, made by OpenShock. It has holes so you can still charge it and reach the power button. There's also a slimmer version in the same folder.
 - **The USB cable** must carry data, not just power. Some cheap cables are charge-only, and the computer won't see the ESP32 through them.
 
 ## Other ESP32 boards
